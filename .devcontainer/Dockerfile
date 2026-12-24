@@ -2,9 +2,11 @@ FROM maven:3-amazoncorretto-25
 
 RUN dnf install -y \
         git \
+        gzip \
         jq \
         less \
         shadow-utils \
+        tar \
         tree \
         unzip \
         zip \
