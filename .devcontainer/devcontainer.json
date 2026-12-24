@@ -1,0 +1,19 @@
+{
+  "name": "cognito-repeater-java",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "user",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "zsh",
+        "terminal.integrated.profiles.linux": {
+          "zsh": {
+            "path": "/bin/zsh"
+          }
+        }
+      }
+    }
+  }
+}
