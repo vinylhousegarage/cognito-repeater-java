@@ -29,11 +29,11 @@ ENV MAVEN_CONFIG=/home/${USERNAME}/.m2
 USER ${USERNAME}
 
 RUN git clone --depth 1 \
-    https://github.com/zsh-users/zsh-syntax-highlighting.git \
-    /home/${USERNAME}/.zsh/zsh-syntax-highlighting
-
-RUN git clone --depth 1 \
     https://github.com/zsh-users/zsh-autosuggestions.git \
     /home/${USERNAME}/.zsh/zsh-autosuggestions
+
+RUN git clone --depth 1 \
+    https://github.com/zsh-users/zsh-syntax-highlighting.git \
+    /home/${USERNAME}/.zsh/zsh-syntax-highlighting
 
 COPY --chown=${USERNAME}:${USERNAME} .zshrc /home/${USERNAME}/.zshrc
